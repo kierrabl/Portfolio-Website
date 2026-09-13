@@ -42,7 +42,7 @@ function Navbar() {
 					<ul className="flex flex-col space-y-2 pt-2 border-t border-white">
 						<li><a className="text-white text-lg font-bold" href="https://www.linkedin.com/in/kierra-blankespoor">LinkedIn</a></li>
 						<li><a className="text-white text-lg font-bold" href="https://github.com/kierrabl">GitHub</a></li>
-						<li><a className="text-white text-lg font-bold" href="https://drive.google.com/file/d/1GqohArtnvs8gd8LUr3waBmBE2yLr22_e/view?usp=sharing">Resume</a></li>
+						<li><a className="text-white text-lg font-bold" href="https://drive.google.com/file/d/1QvvpBxlKQ7AfQrxCCkYRfq-RQ3C_T3Fm/view?usp=sharing">Resume</a></li>
 						<li><a className="text-white text-lg font-bold" href="mailto:kierrablankespoor@cmail.carleton.ca">Email</a></li>
 					</ul>
 				</div>
