@@ -26,7 +26,16 @@ function Navbar() {
 					<ul className="flex space-x-6">
 						<li><a className="text-white font-body text-lg font-bold hover:text-gray-300" href="https://www.linkedin.com/in/kierra-blankespoor">LinkedIn</a></li>
 						<li><a className="text-white font-body text-lg font-bold hover:text-gray-300" href="https://github.com/kierrabl">GitHub</a></li>
-						<li><a className="text-white font-body text-lg font-bold hover:text-gray-300" href="/Kierra_Blankespoor_Resume.pdf">Resume</a></li>
+						<li>
+							<a
+								className="text-white font-body text-lg font-bold hover:text-gray-300"
+								href={`${process.env.PUBLIC_URL}/Kierra_Blankespoor_Resume.pdf`}
+								target="_blank"
+								rel="noopener noreferrer"
+							>
+								Resume
+							</a>
+						</li>
 						<li><a className="text-white font-body text-lg font-bold hover:text-gray-300" href="mailto:kierra.blankespoor@gmail.com">Email</a></li>
 					</ul>
 				</div>
@@ -42,7 +51,17 @@ function Navbar() {
 					<ul className="flex flex-col space-y-2 pt-2 border-t border-white">
 						<li><a className="text-white text-lg font-bold" href="https://www.linkedin.com/in/kierra-blankespoor">LinkedIn</a></li>
 						<li><a className="text-white text-lg font-bold" href="https://github.com/kierrabl">GitHub</a></li>
-						<li><a className="text-white text-lg font-bold" href="/Kierra_Blankespoor_Resume.pdf">Resume</a></li>
+						<li>
+							<a
+								className="text-white text-lg font-bold"
+								href={`${process.env.PUBLIC_URL}/Kierra_Blankespoor_Resume.pdf`}
+								target="_blank"
+								rel="noopener noreferrer"
+								onClick={toggleMenu}
+							>
+								Resume
+							</a>
+						</li>
 						<li><a className="text-white text-lg font-bold" href="mailto:kierra.blankespoor@gmail.com">Email</a></li>
 					</ul>
 				</div>

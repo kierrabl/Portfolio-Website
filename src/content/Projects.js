@@ -6,7 +6,7 @@ const projects = [
 		description: " A computer vision application that classifies five feline postures using HOG feature extraction and Support Vector Machines. Built using a custom dataset of 300 images to train and evaluate a supervised machine learning model.",
 		languages: "Python, OpenCV, scikit-learn, NumPy, Machine Learning",
 		link: "https://github.com/kierrabl/Pawsture"
-	}
+	},
 	{
 		title: "Book Club",
 		description:
