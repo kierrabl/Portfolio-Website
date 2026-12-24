@@ -28,7 +28,7 @@ const experiences = [
 	},
 	{
 		job: "Lead Administrative Student",
-		companyAndLocation: "FIRST Robotics Team - Team DAVE, Waterloo ON",
+		companyAndLocation: "FIRST Robotics - Team 3683 Team DAVE, Waterloo ON",
 		timeFrame: "September 2017 - January 2022",
 	},
 ];
