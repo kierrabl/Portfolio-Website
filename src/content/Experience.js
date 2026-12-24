@@ -2,6 +2,11 @@ import ExperienceCard from "./ExperienceCard";
 
 const experiences = [
 	{
+		job: " Teaching Assistant - Database Maanagement Systems",
+		companyAndLocation: "Carleton University, Ottawa ON",
+		timeFrame: "January 2027 - Present",
+	},
+	{
 		job: "Test Automation Developer Intern",
 		companyAndLocation: "Ford Motor Company of Canada, Ottawa ON",
 		timeFrame: "September 2025 - August 2026",

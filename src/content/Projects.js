@@ -2,6 +2,12 @@ import ProjectCard from "./ProjectCard";
 
 const projects = [
 	{
+		title: "Pawsture",
+		description: " A computer vision application that classifies five feline postures using HOG feature extraction and Support Vector Machines. Built using a custom dataset of 300 images to train and evaluate a supervised machine learning model.",
+		languages: "Python, OpenCV, scikit-learn, NumPy, Machine Learning",
+		link: "https://github.com/kierrabl/Pawsture"
+	}
+	{
 		title: "Book Club",
 		description:
 			"A front-end web application built with a focus on dynamic interaction and user engagement. It allows book club members to create logins, search for books, and write reviews which other users can view.",

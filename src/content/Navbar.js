@@ -26,8 +26,8 @@ function Navbar() {
 					<ul className="flex space-x-6">
 						<li><a className="text-white font-body text-lg font-bold hover:text-gray-300" href="https://www.linkedin.com/in/kierra-blankespoor">LinkedIn</a></li>
 						<li><a className="text-white font-body text-lg font-bold hover:text-gray-300" href="https://github.com/kierrabl">GitHub</a></li>
-						<li><a className="text-white font-body text-lg font-bold hover:text-gray-300" href="https://drive.google.com/file/d/1SnNCPfRcrBGsemVoO4vneSxNj5_jyl-A/view?usp=sharing">Resume</a></li>
-						<li><a className="text-white font-body text-lg font-bold hover:text-gray-300" href="mailto:kierrablankespoor@cmail.carleton.ca">Email</a></li>
+						<li><a className="text-white font-body text-lg font-bold hover:text-gray-300" href="/Kierra_Blankespoor_Resume.pdf">Resume</a></li>
+						<li><a className="text-white font-body text-lg font-bold hover:text-gray-300" href="mailto:kierra.blankespoor@gmail.com">Email</a></li>
 					</ul>
 				</div>
 			</div>
@@ -42,8 +42,8 @@ function Navbar() {
 					<ul className="flex flex-col space-y-2 pt-2 border-t border-white">
 						<li><a className="text-white text-lg font-bold" href="https://www.linkedin.com/in/kierra-blankespoor">LinkedIn</a></li>
 						<li><a className="text-white text-lg font-bold" href="https://github.com/kierrabl">GitHub</a></li>
-						<li><a className="text-white text-lg font-bold" href="https://drive.google.com/file/d/1QvvpBxlKQ7AfQrxCCkYRfq-RQ3C_T3Fm/view?usp=sharing">Resume</a></li>
-						<li><a className="text-white text-lg font-bold" href="mailto:kierrablankespoor@cmail.carleton.ca">Email</a></li>
+						<li><a className="text-white text-lg font-bold" href="/Kierra_Blankespoor_Resume.pdf">Resume</a></li>
+						<li><a className="text-white text-lg font-bold" href="mailto:kierra.blankespoor@gmail.com">Email</a></li>
 					</ul>
 				</div>
 			)}
