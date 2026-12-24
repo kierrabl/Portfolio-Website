@@ -21,6 +21,7 @@ function Navbar() {
 					<ul className="flex space-x-6">
 						<li><Link className="text-white font-body text-lg font-bold hover:text-gray-300" to="#About">About</Link></li>
 						<li><Link className="text-white font-body text-lg font-bold hover:text-gray-300" to="#Experience">Experience</Link></li>
+						<li><Link className="text-white font-body text-lg font-bold hover:text-gray-300" to="#Skills">Technical Skills</Link></li>
 						<li><Link className="text-white font-body text-lg font-bold hover:text-gray-300" to="#Projects">Projects</Link></li>
 					</ul>
 					<ul className="flex space-x-6">
