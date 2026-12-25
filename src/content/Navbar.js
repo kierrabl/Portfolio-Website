@@ -47,6 +47,7 @@ function Navbar() {
 					<ul className="flex flex-col space-y-2">
 						<li><Link className="text-white text-lg font-bold" to="#About" onClick={toggleMenu}>About</Link></li>
 						<li><Link className="text-white text-lg font-bold" to="#Experience" onClick={toggleMenu}>Experience</Link></li>
+						<li><Link className="text-white text-lg font-bold" to="#Skills" onClick={toggleMenu}>Technical Skills</Link></li>
 						<li><Link className="text-white text-lg font-bold" to="#Projects" onClick={toggleMenu}>Projects</Link></li>
 					</ul>
 					<ul className="flex flex-col space-y-2 pt-2 border-t border-white">

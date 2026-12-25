@@ -1,18 +1,18 @@
 import SkillCard from "./SkillCard";
 
 const skills = [
-    { name: "Python", icon: "devicon-python-plain" },
-    { name: "Java", icon: "devicon-java-plain" },
-    { name: "C++", icon: "devicon-cplusplus-plain" },
-    { name: "C", icon: "devicon-c-plain" },
-    { name: "JavaScript", icon: "devicon-javascript-plain" },
-    { name: "React", icon: "devicon-react-original" },
-    { name: "HTML", icon: "devicon-html5-plain" },
-    { name: "CSS", icon: "devicon-css3-plain" },
-    { name: "Tailwind CSS", icon: "devicon-tailwindcss-original" },
-    { name: "PostgreSQL", icon: "devicon-postgresql-plain" },
-    { name: "Git", icon: "devicon-git-plain" },
-    { name: "OpenCV", icon: "devicon-opencv-plain" },
+    { name: "Python", icon: "python/python-original.svg" },
+    { name: "Java", icon: "java/java-original.svg" },
+    { name: "C++", icon: "cplusplus/cplusplus-original.svg" },
+    { name: "C", icon: "c/c-original.svg" },
+    { name: "JavaScript", icon: "javascript/javascript-original.svg" },
+    { name: "React", icon: "react/react-original.svg" },
+    { name: "HTML", icon: "html5/html5-original.svg" },
+    { name: "CSS", icon: "css3/css3-original.svg" },
+    { name: "Tailwind CSS", icon: "tailwindcss/tailwindcss-original.svg" },
+    { name: "PostgreSQL", icon: "postgresql/postgresql-original.svg" },
+    { name: "Git", icon: "git/git-original.svg" },
+    { name: "OpenCV", icon: "opencv/opencv-original.svg" },
 ];
 
 function Skills() {
